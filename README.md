@@ -61,6 +61,8 @@ node --test tests/engine.test.js
 
 검증 기준: 12월 31일 06:05–10:05 OI +2,849.473 BTC, 10:05–23:40 OI +2,547.002 BTC, 23:40–1월 1일 01:55 OI −4,624.237 BTC. OI 4분면 분류와 CVD, LS, 정산 이벤트, 누락 검증을 포함합니다.
 
+엔진 테스트 4개와 DOM/Canvas 모사 환경의 구간 선택, 계약 전환, 30일 선택, 구간 저장 테스트를 통과했습니다. 개발 환경에 Chromium 실행 파일이 없어 실제 브라우저의 전체 화면·다운로드 및 모바일 렌더링은 아직 검증하지 못했습니다.
+
 ## 데이터 출처
 
 - [Binance USDT-M market data](https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data)
